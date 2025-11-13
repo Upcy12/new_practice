@@ -13,7 +13,6 @@
                 <th class="border-end"scope="col">Фамилия</th>
                 <th class="border-end"scope="col">Email</th>
                 <th class="border-end"scope="col">Специализация</th>
-                <th scope="col">Действие</th>
             </tr>
         </thead>
         <tbody>
@@ -24,9 +23,6 @@
                     <th class="border-end" scope="col">{{$teacher->sername }}</th>
                     <th class="border-end" scope="col">{{$teacher->email }}</th>
                     <th class="border-end" scope="col">{{$teacher->specialisation() }}</th>
-                    <th class="border-end" scope="col">
-                        <a href="">Удалить</a>
-                    </th>
                 </tr>
             @endforeach
         </tbody>
